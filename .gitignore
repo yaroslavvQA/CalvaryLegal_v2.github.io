@@ -1,0 +1,27 @@
+# cPanel / hosting server files
+access-logs/
+cgi-bin/
+etc/
+logs/
+mail/
+public_ftp/
+ssl/
+tmp/
+tools/
+www/
+.well-known/
+
+# Backups & drafts
+Backup/
+public_html-backup
+public_html-backup.html
+
+# IDE / editor
+.claude/
+.vscode/
+.idea/
+*.DS_Store
+Thumbs.db
+
+# OS
+desktop.ini

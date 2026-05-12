@@ -1,0 +1,79 @@
+# Calvary International Law PLLC
+
+> Calvary International Law PLLC is a boutique international law firm based in Washington, DC. The firm provides sophisticated cross-border legal counsel — international tax, estate planning, and global wealth structuring — for families, founders, and institutions whose lives and assets span multiple jurisdictions.
+
+## About the Firm
+
+- **Type:** Boutique international law firm
+- **Location:** 1763 Columbia Road NW, Suite 175, Washington, DC 20009
+- **Licensed:** Washington, DC · Bar No. 1023271
+- **Coverage:** Of-counsel network across all 50 US states; international partner counsel in 12+ jurisdictions
+- **Contact:** yoni@calvarylegal.com
+- **Website:** https://www.calvarylegal.com
+- **Schedule:** https://calendly.com/yoni-calvarylegal/30min
+
+## The Attorney
+
+**Yonathan Amselem, Esq.** — Founder & Principal Attorney
+
+Mr. Amselem founded Calvary International Law PLLC to deliver institutional-caliber international legal counsel with the discretion and direct attention that complex cross-border matters demand. Every client engages directly with the attorney who builds the strategy and is accountable for the result. No delegation to associates.
+
+**Practice focus:** International tax law · Cross-border estate planning · Global wealth structuring
+
+## Practice Areas
+
+### International Estate Planning
+Comprehensive estate and succession planning for families with assets, beneficiaries, or residency across multiple jurisdictions. Cross-border trusts, succession planning, asset protection, foreign trusts.
+
+### International Tax Strategy
+Full-spectrum US international tax law — pre-immigration planning, expatriation, GILTI, PFIC compliance, FBAR/FATCA, exit tax planning, treaty analysis. Coordinated with CPAs and foreign counsel.
+
+### Cross-Border Business Transactions
+Entity structuring, cross-border M&A, holding companies, joint ventures, and the tax implications of international commercial arrangements.
+
+### Cross-Border Planning
+Integrated planning for globally mobile individuals — dual citizens, expatriates, foreign nationals with US ties, pre-immigration and pre-departure planning.
+
+### Of-Counsel Network
+Vetted of-counsel attorneys across all 50 US states plus international partner counsel in key jurisdictions — enabling seamless, coordinated representation.
+
+## Key Legal Topics Covered
+
+- FBAR (FinCEN 114) and FATCA (Form 8938) compliance
+- Foreign trust reporting (Form 3520 / 3520-A)
+- Controlled foreign corporation reporting (Form 5471)
+- GILTI and Subpart F income
+- IRC § 877A exit tax and expatriation planning
+- US–foreign tax treaty analysis and elections
+- Pre-immigration planning and wealth restructuring
+- Cook Islands and offshore asset protection trusts
+- Liechtenstein foundations and Anstalts
+- DIFC (Dubai International Financial Centre) structures
+- Forced heirship planning under civil law jurisdictions
+
+## Jurisdictions
+
+Cook Islands · Nevis · Liechtenstein · Isle of Man · UAE / Dubai · Switzerland · Cayman Islands · British Virgin Islands · Canada · Bahamas · Costa Rica · Belize
+
+## Network Coverage
+
+- **United States:** All 50 states (of-counsel network)
+- **Europe:** United Kingdom · Switzerland · Liechtenstein · Isle of Man
+- **Middle East:** UAE · Dubai · Abu Dhabi
+- **Caribbean & Offshore:** Cayman Islands · BVI · Bahamas · Nevis · Cook Islands
+- **Latin America:** Costa Rica · Belize · Brazil
+- **Asia Pacific:** Singapore · Hong Kong · Australia
+
+## Site Pages
+
+- [Home](https://www.calvarylegal.com/)
+- [Practice Areas](https://www.calvarylegal.com/practice-areas.html)
+- [Cross-Border Planning](https://www.calvarylegal.com/cross-border.html)
+- [Attorney](https://www.calvarylegal.com/attorney.html)
+- [Our Approach](https://www.calvarylegal.com/our-approach.html)
+- [Our Network](https://www.calvarylegal.com/our-network.html)
+- [Jurisdictions](https://www.calvarylegal.com/jurisdictions.html)
+
+## Structured Data
+
+This website publishes JSON-LD structured data (schema.org) on every page including LegalService, Attorney/Person, WebSite, and WebPage types.
